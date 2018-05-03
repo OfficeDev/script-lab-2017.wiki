@@ -4,6 +4,7 @@
 * Test WAC
 * On breaking function heartbeat shouldn't die
 * Have console act like a true queue (clearing local storage as soon as it reads off).
+* [Super quick? Nico] Don't use unpkg, use our local package instead
 
 # High ROI, medium work
 * Navigate to dashboard on "run"
