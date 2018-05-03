@@ -3,7 +3,7 @@
 * On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
 * Test WAC
 * On breaking function heartbeat shouldn't die
-* Have console act like a true queue (clearing local storage as soon as it reads off).
+* [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] [Super quick? Nico] Don't use unpkg, use our local package instead
 
 # High ROI, medium work
