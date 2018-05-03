@@ -17,8 +17,8 @@
 * [ ] Scroll behavior (on both summary and welcome screen)
 * [ ] Jump to details on clicking on an item (esp. error item)
 * [ ] Move runner status to front page (?).
-* [ ] Console:  instead of rendering list of comments, render text explaining what it is
-* [ ] Console - color based on 'info' | 'warn' | 'error'
+* [x] Console:  instead of rendering list of comments, render text explaining what it is
+* [x] Console - color based on 'info' | 'warn' | 'error'
 * [ ] CamelCase / namespaces?...
 
 
