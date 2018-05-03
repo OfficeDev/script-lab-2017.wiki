@@ -2,14 +2,24 @@
 * API set + flight check
 * On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
 * Test WAC
+* On breaking function heartbeat shouldn't die
+* Have console act like a true queue (clearing local storage as soon as it reads off).
 
 # High ROI, medium work
 * Navigate to dashboard on "run"
 * Export
 
 # Minor TODOs
+* Tell what function logged.  Maybe eliminate others.
 * Text about Chakra
 * Jump to details on clicking on an item (esp. error item)
 * Move runner status to front page (?).
-* Console.log -- add explanatory note?
-* CamelCase
+* Console:  instead of rendering list of comments, render text explaining what it is
+* Console - color based on 'info' | 'warn' | 'error'
+* CamelCase / namespaces?...
+
+
+***
+
+# Doesn't meet the bar:
+* console.log of string shows up as quotes
