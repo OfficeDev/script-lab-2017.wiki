@@ -9,7 +9,7 @@
 # High ROI, medium work
 * Navigate to dashboard on "run"
 * Export
-* Samples !!!
+* Samples.  (Maybe need to also do a "lastOpened" fix in parallel with that)
 
 # Minor TODOs
 * [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
