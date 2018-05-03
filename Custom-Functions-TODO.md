@@ -12,15 +12,13 @@
 * Samples !!!
 
 # Minor TODOs
-* [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
-
-[ ]Text about Chakra
-
-* Jump to details on clicking on an item (esp. error item)
-* Move runner status to front page (?).
-* Console:  instead of rendering list of comments, render text explaining what it is
-* Console - color based on 'info' | 'warn' | 'error'
-* CamelCase / namespaces?...
+* [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
+* [ ] Text about Chakra
+* [ ] Jump to details on clicking on an item (esp. error item)
+* [ ] Move runner status to front page (?).
+* [ ] Console:  instead of rendering list of comments, render text explaining what it is
+* [ ] Console - color based on 'info' | 'warn' | 'error'
+* [ ] CamelCase / namespaces?...
 
 
 ***
