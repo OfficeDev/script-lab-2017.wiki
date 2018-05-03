@@ -10,7 +10,7 @@
 * Export
 
 # Minor TODOs
-* Tell what function logged.  Maybe eliminate others.
+* [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
 * Text about Chakra
 * Jump to details on clicking on an item (esp. error item)
 * Move runner status to front page (?).
