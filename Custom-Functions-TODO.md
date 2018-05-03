@@ -14,7 +14,7 @@
 # Minor TODOs
 * [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
 * [x] Text about Chakra
-* [ ] Scroll behavior (on both summary and welcome screen)
+* [x] Scroll behavior (on both summary and welcome screen)
 * [ ] Jump to details on clicking on an item (esp. error item)
 * [ ] Move runner status to front page (?).
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
