@@ -15,8 +15,8 @@
 * [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
-* [ ] Jump to details on clicking on an item (esp. error item)
-* [ ] Move runner status to front page (?).
+* [ ] Jump to details on clicking on an item (esp. error item) [NOT EASY, DEFERRING]
+* [ ] Move runner status to front page (?). [WONT FIX]
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
 * [x] Console - color based on 'info' | 'warn' | 'error'
 * [x] CamelCase / namespaces?...
