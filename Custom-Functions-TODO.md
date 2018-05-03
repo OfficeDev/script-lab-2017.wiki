@@ -19,7 +19,7 @@
 * [ ] Move runner status to front page (?).
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
 * [x] Console - color based on 'info' | 'warn' | 'error'
-* [ ] CamelCase / namespaces?...
+* [x] CamelCase / namespaces?...
 
 
 ***
