@@ -12,3 +12,4 @@
 * Jump to details on clicking on an item (esp. error item)
 * Move runner status to front page (?).
 * Console.log -- add explanatory note?
+* CamelCase
