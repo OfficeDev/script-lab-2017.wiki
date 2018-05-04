@@ -11,6 +11,7 @@
 * [x] Navigate to dashboard on "run"
 
 # Minor TODOs
+* [ ] Runner doesn't scroll nicely
 * [ ] [Nico to do the UI work] Expose info about LogData.source (source function that caused the console.log)
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
