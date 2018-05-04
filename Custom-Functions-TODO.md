@@ -1,22 +1,19 @@
 # Blocker
-* API set + flight check
-* On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
-* Test WAC
-* On breaking function heartbeat shouldn't die
+* [ ] API set + flight check
+* [ ] On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
+* [ ] Test WAC & MAC
+* [ ] On breaking function heartbeat shouldn't die
+* [ ] Heartbeat seems to quit after some time, even though runner still works (?)
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
-* [x] [Super quick? Nico] Don't use unpkg, use our local package instead
+* [x] Don't use unpkg, use our local package instead
 
 # High ROI, medium work
-* Navigate to dashboard on "run"
-* Export
-* Samples.  (Maybe need to also do a "lastOpened" fix in parallel with that)
+* [x] Navigate to dashboard on "run"
 
 # Minor TODOs
 * [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
-* [ ] Jump to details on clicking on an item (esp. error item) **[NOT EASY, DEFERRING]**
-* [ ] Move runner status to front page (?). **[WONT FIX]**
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
 * [x] Console - color based on 'info' | 'warn' | 'error'
 * [x] CamelCase / namespaces?...
@@ -24,5 +21,8 @@
 
 ***
 
-# Doesn't meet the bar:
-* console.log of string shows up as quotes
+# Postponed, or doesn't meet the bar:
+* [ ] Samples.  (Maybe need to also do a "lastOpened" fix in parallel with that)
+* [ ] Jump to details on clicking on an item (esp. error item) **[NOT EASY, DEFERRING]**
+* [ ] Move runner status to front page (?). **[WONT FIX]**
+* [ ] console.log of string shows up as quotes
