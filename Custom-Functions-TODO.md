@@ -11,7 +11,7 @@
 * [x] Navigate to dashboard on "run"
 
 # Minor TODOs
-* [ ] [Maybe] MZ:  Tell what function logged.  Maybe eliminate others.
+* [ ] [Nico to do the UI work] Expose info about LogData.source (source function that caused the console.log)
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
