@@ -13,8 +13,8 @@
 * [x] Navigate to dashboard on "run"
 
 # Minor TODOs
-* [ ] Runner doesn't scroll nicely
-* [ ] Expose info about LogData.source (source function that caused the console.log)
+* [x] Runner doesn't scroll nicely
+* [x] Expose info about LogData.source (source function that caused the console.log)
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
