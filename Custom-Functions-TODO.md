@@ -1,10 +1,11 @@
 # Blocker
-* [ ] API set + flight check
+* [ ] Re-submit **manifest**
+* [ ] API set + flight check (**FIX MAC! and decide what to do on WAC**)
 * [ ] On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
-* [ ] Test WAC & MAC
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] Don't use unpkg, use our local package instead
 * [ ] Fix platform issue re. initial #GETTING_DATA getting stuck
+* [ ] On breaking a function, heartbeat shouldn't die!
 
 # High ROI, medium work
 * [x] Navigate to dashboard on "run"
@@ -27,5 +28,4 @@
 * [ ] console.log of string shows up as quotes
 
 # Can't repro
-* [ ] On breaking function heartbeat shouldn't die
 * [ ] Heartbeat seems to quit after some time, even though runner still works (?)
