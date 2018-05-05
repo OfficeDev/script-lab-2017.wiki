@@ -9,6 +9,7 @@
 
 # High ROI, medium work
 * [x] Navigate to dashboard on "run"
+* [ ] Remove too-frequent firing of "The contents of the Code pane has changed.  Would you like to reload?"
 
 # Minor TODOs
 * [x] Runner doesn't scroll nicely
