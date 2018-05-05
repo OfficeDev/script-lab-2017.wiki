@@ -1,7 +1,7 @@
 # Blocker
 * [x] Re-submit **manifest**  (**SAUNDERS**)
 * [ ] ScriptLab.MySnippetName2.GetData() vs SCRIPTLAB.MYSNIPPETNAME2.GETDATA  (**SAUNDERS**)
-* [ ] Fix API set and flight check (**FIX MAC! and decide what to do on WAC**)
+* [x] Fix API set and flight check (**Mizlatko: double-check**)
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] Don't use unpkg, use our local package instead
 * [ ] Fix platform issue re. initial #GETTING_DATA getting stuck (also update NPM package in Yeoman, getting started, etc.)
