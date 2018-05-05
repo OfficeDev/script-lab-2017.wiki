@@ -1,9 +1,7 @@
 # Blocker
-* [ ] Re-submit **manifest**  (**SAUNDERS**)
+* [x] Re-submit **manifest**  (**SAUNDERS**)
 * [ ] ScriptLab.MySnippetName2.GetData() vs SCRIPTLAB.MYSNIPPETNAME2.GETDATA  (**SAUNDERS**)
 * [ ] Fix API set and flight check (**FIX MAC! and decide what to do on WAC**)
-* [ ] On non-flighted machines, what should we show (ASK SAUNDERS).  E.g., link to how to get Insider Fast?  Blog?...
-* [ ] When should this feature go live?  Now or later?
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] Don't use unpkg, use our local package instead
 * [ ] Fix platform issue re. initial #GETTING_DATA getting stuck (also update NPM package in Yeoman, getting started, etc.)
