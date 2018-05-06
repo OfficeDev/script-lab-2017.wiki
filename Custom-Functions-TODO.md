@@ -9,6 +9,7 @@
 
 # High ROI, medium work
 * [x] Navigate to dashboard on "run"
+* [ ] Untrusted snippets shouldn't show up in registration. Nor look trusted in the functions UI
 * [ ] Remove too-frequent firing of "The contents of the Code pane has changed.  Would you like to reload?"
 
 # Minor TODOs
