@@ -5,7 +5,7 @@
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] Don't use unpkg, use our local package instead
 * [ ] Fix platform issue re. initial #GETTING_DATA getting stuck (also update NPM package in Yeoman, getting started, etc.)
-* [ ] On breaking a function, heartbeat shouldn't die!  Only does when you have 0 scripts alive.
+* [x] On breaking a function, heartbeat shouldn't die!  Only does when you have 0 scripts alive.
 
 # High ROI, medium work
 * [x] Navigate to dashboard on "run"
