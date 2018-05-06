@@ -13,7 +13,7 @@
 * [ ] Remove too-frequent firing of "The contents of the Code pane has changed.  Would you like to reload?"
 
 # Minor TODOs
-* [x] Runner doesn't scroll nicely
+* [ ] Auto-scroll improve today's jerky behavior
 * [x] Expose info about LogData.source (source function that caused the console.log)
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
