@@ -1,6 +1,6 @@
 # Blocker
 * [x] Re-submit manifest
-* [ ] ScriptLab.MySnippetName2.GetData() vs SCRIPTLAB.MYSNIPPETNAME2.GETDATA
+* [x] ScriptLab.MySnippetName2.GetData() vs SCRIPTLAB.MYSNIPPETNAME2.GETDATA
 * [x] Fix API set and flight check (**Mizlatko to double-check**)
 * [x] Have console act like a true queue (clearing local storage as soon as it reads off).
 * [x] Don't use unpkg, use our local package instead
@@ -13,7 +13,7 @@
 * [ ] Remove too-frequent firing of "The contents of the Code pane has changed.  Would you like to reload?"
 
 # Minor TODOs
-* [ ] Auto-scroll improve today's jerky behavior
+* [x] Auto-scroll improve today's jerky behavior
 * [x] Expose info about LogData.source (source function that caused the console.log)
 * [x] Text about Chakra
 * [x] Scroll behavior (on both summary and welcome screen)
