@@ -19,6 +19,7 @@
 * [x] Scroll behavior (on both summary and welcome screen)
 * [x] Console:  instead of rendering list of comments, render text explaining what it is
 * [x] Console - color based on 'info' | 'warn' | 'error'
+* [x] console.log of string shows up as quotes
 
 
 ***
@@ -26,8 +27,3 @@
 # Postponed, or doesn't meet the bar:
 * [ ] Samples.  (Maybe need to also do a "lastOpened" fix in parallel with that)
 * [ ] Jump to details on clicking on an item (esp. error item) **[NOT EASY, DEFERRING]**
-* [ ] Move runner status to front page (?). **[WONT FIX]**
-* [ ] console.log of string shows up as quotes
-
-# Can't repro
-* [ ] Heartbeat seems to quit after some time, even though runner still works (?)
